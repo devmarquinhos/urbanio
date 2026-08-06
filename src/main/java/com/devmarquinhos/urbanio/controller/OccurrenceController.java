@@ -31,6 +31,7 @@ public class OccurrenceController {
         occurrence.setLatitude(dto.latitude());
         occurrence.setLongitude(dto.longitude());
         occurrence.setImage(dto.image());
+        occurrence.setCitizenId(dto.citizenId());
 
         Occurrence saved = repository.save(occurrence);
         return ResponseEntity.status(201).body(saved);
