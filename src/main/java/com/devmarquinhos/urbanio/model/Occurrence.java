@@ -39,6 +39,9 @@ public class Occurrence {
     @Column(columnDefinition = "TEXT")
     private String image; // mantem?
 
+    @Column(name = "citizen_id", nullable = false)
+    private Long citizenId;
+
     @Column(name = "created_at", updatable = false)
     private LocalDateTime createdAt;
 
